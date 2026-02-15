@@ -1,0 +1,22 @@
+{
+    "message": {
+        "token": "",
+        "android": {
+            "notification": {
+                "channel_id": "alert_hight_priority"
+            }
+        },
+        "notification":{
+             "image": "https://fastly.picsum.photos/id/47/300/300.jpg?hmac=2KPJY0NmXwkKGJTkwDvSAdAFd_yVXZ9YGofvhVF9HVo",
+            "title":"Hasil Pertandingan",
+            "body":"Ini adalah notifikasi hasil pertandingan"
+     },
+        "data": {
+             "image": "https://fastly.picsum.photos/id/47/300/300.jpg?hmac=2KPJY0NmXwkKGJTkwDvSAdAFd_yVXZ9YGofvhVF9HVo",
+            "body": "Body of Your Notification in data",
+            "title": "Title of Your Notification in data",
+            "key_1": "Value for key_1",
+            "key_2": "Value for key_2"
+        }
+    }
+}
